@@ -1,8 +1,8 @@
 'use strict';
 const serverTimeline = Object.freeze({
   "startDate": "2026-10-25",
-  "asOfDate": "2026-11-24",
-  "serverDaysAsOf": 31
+  "asOfDate": "2026-11-29",
+  "serverDaysAsOf": 36
 });
 const reports = [
   {
@@ -292,5 +292,41 @@ const reports = [
     "excerpt": "23.11.2026: An einer Mission im Reisdorf teilnehmen und gemeinsam gegen Banditen kämpfen.",
     "topic": "Reisdorf / Einsatz gegen Banditen",
     "body": "Am 23.11.2026 habe ich an einer Mission im Reisdorf teilgenommen. Im Verlauf dieses Einsatzes haben wir gemeinsam gegen Banditen gekämpft. Für mich war wichtig, aufmerksam mit der Gruppe zusammenzuarbeiten und mich auf die gemeinsame Aufgabe zu konzentrieren.\n\nWährend der Auseinandersetzung habe ich darauf geachtet, ruhig zu bleiben und meine Grundlagen kontrolliert einzusetzen. Die Erfahrungen aus meinen bisherigen Übungen und Einsätzen haben mich daran erinnert, auch unter Anspannung auf meine Haltung und die Absprachen mit den anderen zu achten.\n\nAus der Mission nehme ich weitere Erfahrungen für meinen Weg als Shinobi mit. Besonders die Zusammenarbeit und ein bewusster Umgang mit der eigenen Konzentration bleiben für mich wichtige Punkte. Ich möchte meine Eindrücke aus dem Einsatz im Reisdorf im nächsten Training aufgreifen und weiter an meinen Grundlagen arbeiten."
+  },
+  {
+    "id": 34,
+    "date": "2026-11-24",
+    "category": "Information",
+    "title": "Rückblick auf den Schutz Konohas",
+    "excerpt": "Die Erfahrungen vom Schutz der Mauern am Tag des ersten großen Krieges festhalten.",
+    "topic": "Rückblick / Verantwortung für Konoha",
+    "body": "In meinem heutigen Eintrag blicke ich auf den 22.11.2026 zurück. An diesem Tag habe ich die Mauern Konohas beschützt, während der erste große Krieg stattfand. Diese Aufgabe bleibt für mich ein wichtiger Abschnitt meines Weges als Shinobi.\n\nBeim Rückblick steht für mich die Verantwortung für unser Dorf im Mittelpunkt. Der Schutz Konohas bedeutet, die gemeinsame Aufgabe ernst zu nehmen und auch in einer angespannten Lage aufmerksam zu bleiben. Ich möchte meine Erfahrungen nutzen, um meine eigene Haltung besser einzuordnen und verlässlich mit anderen zusammenzuarbeiten.\n\nFür kommende Einsätze nehme ich mir vor, klaren Absprachen zu folgen, Rückmeldungen ernst zu nehmen und meine Konzentration zu bewahren. Mein Rang als Konin erinnert mich daran, Verantwortung bewusst zu tragen und weiterhin aus meinen bisherigen Aufgaben zu lernen."
+  },
+  {
+    "id": 35,
+    "date": "2026-11-25",
+    "category": "Information",
+    "title": "Erfahrungen aus dem Reisdorf mitnehmen",
+    "excerpt": "Auf die Mission gegen Banditen zurückblicken und die Bedeutung der Zusammenarbeit festhalten.",
+    "topic": "Rückblick / Mission im Reisdorf",
+    "body": "Heute knüpfe ich in meinem Berichtsheft an die Mission vom 23.11.2026 im Reisdorf an. Dort haben wir gemeinsam gegen Banditen gekämpft. In diesem Eintrag halte ich fest, welche Gedanken ich aus diesem Einsatz für meinen weiteren Weg mitnehme.\n\nBesonders wichtig ist für mich die Zusammenarbeit innerhalb einer Gruppe. Die eigene Aufmerksamkeit sollte sich auf die gemeinsame Aufgabe richten. Ich möchte verständliche Absprachen beachten und meine Fähigkeiten so einbringen, dass ich für die anderen verlässlich bleibe.\n\nFür mein weiteres Training nehme ich mir vor, meine Grundlagen weiterhin bewusst zu festigen. Dazu gehören eine kontrollierte Bewegung, eine aufmerksame Deckung und ein ruhiger Umgang mit Anspannung. Die Erfahrungen aus dem Reisdorf erinnern mich daran, wie eng die persönliche Entwicklung und das Handeln im Team miteinander verbunden sind."
+  },
+  {
+    "id": 36,
+    "date": "2026-11-26",
+    "category": "Information",
+    "title": "Verantwortung beim Geleitschutz",
+    "excerpt": "Die bisherigen Erfahrungen im Personenschutz einordnen und Ziele für weitere Schutzaufgaben formulieren.",
+    "topic": "Personenschutz / Rückblick und Ziele",
+    "body": "In meinem heutigen Eintrag beschäftige ich mich mit der Verantwortung beim Geleitschutz. Die Schutzmission für die Diplomatenführung vom 20.11.2026 und der am folgenden Tag gemeinsam mit meinem Bruder Hogiki bestandene Kampftest bilden dafür wichtige Erfahrungen.\n\nBeim Personenschutz steht für mich die anvertraute Aufgabe im Mittelpunkt. Aufmerksamkeit, klare Absprachen und Vertrauen innerhalb des Teams gehören für mich zusammen. Ich möchte Anweisungen sorgfältig aufnehmen und dazu beitragen, dass die Zusammenarbeit übersichtlich und verlässlich bleibt.\n\nFür weitere Schutzaufgaben nehme ich mir vor, ruhig zu bleiben und meine Verantwortung bewusst wahrzunehmen. Die bisherigen Einsätze und Tests geben mir Anhaltspunkte dafür, woran ich weiter arbeiten möchte. Gleichzeitig bleibt es mein Ziel, offen für Hinweise zu sein und von den Erfahrungen meiner Teammitglieder zu lernen."
+  },
+  {
+    "id": 37,
+    "date": "2026-11-27",
+    "category": "Mission",
+    "title": "Geleitschutz für die Diplomatenteams und den Hokage",
+    "excerpt": "27.11.2026: Mit meinem Bruder Hogiki als Teamleiter die Diplomatenteams und den Hokage begleiten und beschützen.",
+    "topic": "Diplomatie / Geleitschutz unter Hogikis Leitung",
+    "body": "Am 27.11.2026 habe ich, Supada Itami, an einer Geleitschutzmission für die Diplomatenteams und den Hokage teilgenommen. Mein Bruder Hogiki war bei diesem Auftrag der Teamleiter. Gemeinsam mit ihm und dem Team habe ich die Schutzaufgabe übernommen.\n\nWährend des Einsatzes stand für mich der Geleitschutz im Mittelpunkt. Ich habe mich darauf konzentriert, aufmerksam mitzuarbeiten und die Absprachen unter Hogikis Leitung zu beachten. Mir war wichtig, meine Rolle im Team verlässlich auszufüllen und die gemeinsame Verantwortung ernst zu nehmen.\n\nDie Mission knüpft für mich an meine bisherigen Erfahrungen im Personenschutz an. Dass mein Bruder Hogiki das Team leitete, macht diesen Einsatz zu einem besonderen Eintrag in meinem Berichtsheft. Für meinen weiteren Weg nehme ich mit, wie wichtig Vertrauen, Aufmerksamkeit und eine klare Zusammenarbeit bei einer Schutzaufgabe sind."
   }
 ];

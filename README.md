@@ -1,6 +1,6 @@
 # Supada Itami · Das Konoha-Buch
 
-Persönliche Naruto-Rollenspiel-Chronik mit 33 Berichten, gegliedert nach Spielmonaten. Statische Website auf GitHub Pages, ohne Build.
+Persönliche Naruto-Rollenspiel-Chronik mit 37 Berichten, gegliedert nach Spielmonaten. Statische Website auf GitHub Pages, ohne Build.
 
 ## Zeitrechnung
 
@@ -8,7 +8,7 @@ Persönliche Naruto-Rollenspiel-Chronik mit 33 Berichten, gegliedert nach Spielm
 
 Die ersten beiden früheren Datierungsvorschläge wurden auf den ersten Servertag gelegt. Die bisherigen 24 Berichtstexte, Titel und IDs bleiben erhalten. Mehrere Berichte vom selben realen Datum stehen zusammen in einem Spielmonat. Monate ohne Bericht werden als solche angezeigt; es werden keine Tätigkeiten ergänzt. Die Spielzeit ist die seit dem Beitritt vergangene Zeit, keine Angabe zum Alter des Charakters.
 
-Die Monatszählung wächst beim Laden mit dem realen Datum in Europe/Berlin weiter. Der aktuelle Dokumentationsstand am 24.11.2026 entspricht Servertag 31 und Spielmonat 31. Ein früher eingestelltes Geräte-Datum lässt den belegten Stand nicht zurückfallen.
+Die Monatszählung wächst beim Laden mit dem realen Datum in Europe/Berlin weiter. Der aktuelle Dokumentationsstand am 29.11.2026 entspricht Servertag 36 und Spielmonat 36. Ein früher eingestelltes Geräte-Datum lässt den belegten Stand nicht zurückfallen.
 
 | Rangaufstieg | Reales Datum | Spielmonat |
 | --- | --- | --- |
@@ -22,7 +22,11 @@ Die Berichte 25 bis 31 ergänzen die Spielmonate 22 bis 28. Für den 15. bis 19.
 
 ## Missionsberichte vom 22. und 23.11.2026
 
-Bericht 32 dokumentiert den Schutz von Konohas Mauern am **22.11.2026**, dem vom Nutzer genannten Tag des ersten großen Krieges (Spielmonat 29). Bericht 33 beschreibt die Teilnahme an der Mission gegen Banditen im **Reisdorf am 23.11.2026** (Spielmonat 30). Die bisherigen 31 Berichte bleiben unverändert. Für den aktuellen Spielmonat 31 wurde keine weitere Tätigkeit ergänzt.
+Bericht 32 dokumentiert den Schutz von Konohas Mauern am **22.11.2026**, dem vom Nutzer genannten Tag des ersten großen Krieges (Spielmonat 29). Bericht 33 beschreibt die Teilnahme an der Mission gegen Banditen im **Reisdorf am 23.11.2026** (Spielmonat 30). Die bisherigen 31 Berichte bleiben unverändert.
+
+## Berichte vom 24. bis 27.11.2026
+
+Die Berichte 34 bis 36 sind allgemeine, bearbeitbare Rückblicke zu den bereits bekannten Einsätzen an Konohas Mauern und im Reisdorf sowie zu den bisherigen Erfahrungen im Personenschutz. Für diese Tage wurden keine zusätzlichen Missionen oder Prüfergebnisse erfunden. Bericht 37 beruht auf der Angabe des Nutzers: Am **27.11.2026** nahm Supada Itami am Geleitschutz für die **Diplomatenteams und den Hokage** teil. Sein Bruder **Hogiki war der Teamleiter**. Die vier Berichte gehören zu den Spielmonaten 31 bis 34. Die bisherigen 33 Berichte bleiben unverändert; die Spielmonate 35 und 36 enthalten keine neuen Tätigkeiten.
 
 ## Bedienung
 
@@ -32,7 +36,7 @@ Bericht 32 dokumentiert den Schutz von Konohas Mauern am **22.11.2026**, dem vom
 - Auf dem Handy zwischen „Monate“ und „Lesen“ wechseln.
 - „Bearbeiten“ ändert einzelne Berichte. Das reale Datum bestimmt ihren Spielmonat. Rangtitel und Rangdaten bleiben fest.
 - Vorhandene Änderungen bleiben unter `supada-itami-reports-v1` erhalten. Frühere Datierungsvorschläge außerhalb der Serverzeit werden für die Zuordnung auf deren Grenzen begrenzt; gespeicherte Texte werden nicht überschrieben.
-- „Text“ und „Drucken / PDF“ exportieren alle Spielmonate und alle 33 Berichte mit der Zeitregel und den realen Daten.
+- „Text“ und „Drucken / PDF“ exportieren alle Spielmonate und alle 37 Berichte mit der Zeitregel und den realen Daten.
 
 Berichte sind fiktive, bearbeitbare Textvorschläge für das Rollenspiel. Charakterbild, Daiton, Konin-Rang und Nindō „Der Tod ist keine Schande.“ bleiben erhalten.
 
