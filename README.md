@@ -42,7 +42,7 @@ Die Berichte 38 bis 40 füllen die zuvor leeren Spielmonate **12 bis 14** (05.�
 - Vorhandene Änderungen bleiben unter `supada-itami-reports-v1` erhalten. Frühere Datierungsvorschläge außerhalb der Serverzeit werden für die Zuordnung auf deren Grenzen begrenzt; gespeicherte Texte werden nicht überschrieben.
 - „Text“ und „Drucken / PDF“ exportieren alle Spielmonate und alle 40 Berichte mit der Zeitregel und den realen Daten.
 
-Berichte sind fiktive, bearbeitbare Textvorschläge für das Rollenspiel. Charakterbild, Daiton, Konin-Rang und Nindō „Der Tod ist keine Schande.“ bleiben erhalten.
+Berichte sind fiktive, bearbeitbare Textvorschläge für das Rollenspiel. Das aktuelle Kekkei Genkai ist **Futton – die Stärke des Nebels**. Charakterbild, Konin-Rang und Nindō „Der Tod ist keine Schande.“ bleiben erhalten. Frühere Berichte über Daiton bleiben als historische Einträge bestehen.
 
 ## Aufbau und Direktlinks
 
