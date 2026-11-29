@@ -1,6 +1,6 @@
 # Supada Itami · Das Konoha-Buch
 
-Persönliche Naruto-Rollenspiel-Chronik mit 37 Berichten, gegliedert nach Spielmonaten. Statische Website auf GitHub Pages, ohne Build.
+Persönliche Naruto-Rollenspiel-Chronik mit 40 Berichten, gegliedert nach Spielmonaten. Statische Website auf GitHub Pages, ohne Build.
 
 ## Zeitrechnung
 
@@ -28,6 +28,10 @@ Bericht 32 dokumentiert den Schutz von Konohas Mauern am **22.11.2026**, dem vom
 
 Die Berichte 34 bis 36 sind allgemeine, bearbeitbare Rückblicke zu den bereits bekannten Einsätzen an Konohas Mauern und im Reisdorf sowie zu den bisherigen Erfahrungen im Personenschutz. Für diese Tage wurden keine zusätzlichen Missionen oder Prüfergebnisse erfunden. Bericht 37 beruht auf der Angabe des Nutzers: Am **27.11.2026** nahm Supada Itami am Geleitschutz für die **Diplomatenteams und den Hokage** teil. Sein Bruder **Hogiki war der Teamleiter**. Die vier Berichte gehören zu den Spielmonaten 31 bis 34. Die bisherigen 33 Berichte bleiben unverändert; die Spielmonate 35 und 36 enthalten keine neuen Tätigkeiten.
 
+## Ergänzte Spielmonate 12 bis 14
+
+Die Berichte 38 bis 40 füllen die zuvor leeren Spielmonate **12 bis 14** (05.–07.11.2026). Sie beschreiben die vom Nutzer genannten erfolglosen Versuche beim Militär, bei der Palastdivision, in der Wissenschaft und in der Archäologie. Die Aufteilung auf die drei Spielmonate ist eine redaktionelle Zuordnung; konkrete Prüfungen, Ablehnungsgründe oder spätere Aufnahmen werden nicht ergänzt. Die bisherigen 37 Berichte sowie alle Rangaufstiege bleiben unverändert. Berichts-IDs bleiben stabil; die Monatsansicht ordnet die neuen Einträge nach ihrem Datum ein.
+
 ## Bedienung
 
 - Den Einband oder „Mein Buch öffnen“ anklicken. Die flüssige Überblendung respektiert reduzierte Bewegung.
@@ -36,7 +40,7 @@ Die Berichte 34 bis 36 sind allgemeine, bearbeitbare Rückblicke zu den bereits 
 - Auf dem Handy zwischen „Monate“ und „Lesen“ wechseln.
 - „Bearbeiten“ ändert einzelne Berichte. Das reale Datum bestimmt ihren Spielmonat. Rangtitel und Rangdaten bleiben fest.
 - Vorhandene Änderungen bleiben unter `supada-itami-reports-v1` erhalten. Frühere Datierungsvorschläge außerhalb der Serverzeit werden für die Zuordnung auf deren Grenzen begrenzt; gespeicherte Texte werden nicht überschrieben.
-- „Text“ und „Drucken / PDF“ exportieren alle Spielmonate und alle 37 Berichte mit der Zeitregel und den realen Daten.
+- „Text“ und „Drucken / PDF“ exportieren alle Spielmonate und alle 40 Berichte mit der Zeitregel und den realen Daten.
 
 Berichte sind fiktive, bearbeitbare Textvorschläge für das Rollenspiel. Charakterbild, Daiton, Konin-Rang und Nindō „Der Tod ist keine Schande.“ bleiben erhalten.
 

@@ -328,5 +328,32 @@ const reports = [
     "excerpt": "27.11.2026: Mit meinem Bruder Hogiki als Teamleiter die Diplomatenteams und den Hokage begleiten und beschützen.",
     "topic": "Diplomatie / Geleitschutz unter Hogikis Leitung",
     "body": "Am 27.11.2026 habe ich, Supada Itami, an einer Geleitschutzmission für die Diplomatenteams und den Hokage teilgenommen. Mein Bruder Hogiki war bei diesem Auftrag der Teamleiter. Gemeinsam mit ihm und dem Team habe ich die Schutzaufgabe übernommen.\n\nWährend des Einsatzes stand für mich der Geleitschutz im Mittelpunkt. Ich habe mich darauf konzentriert, aufmerksam mitzuarbeiten und die Absprachen unter Hogikis Leitung zu beachten. Mir war wichtig, meine Rolle im Team verlässlich auszufüllen und die gemeinsame Verantwortung ernst zu nehmen.\n\nDie Mission knüpft für mich an meine bisherigen Erfahrungen im Personenschutz an. Dass mein Bruder Hogiki das Team leitete, macht diesen Einsatz zu einem besonderen Eintrag in meinem Berichtsheft. Für meinen weiteren Weg nehme ich mit, wie wichtig Vertrauen, Aufmerksamkeit und eine klare Zusammenarbeit bei einer Schutzaufgabe sind."
+  },
+  {
+    "id": 38,
+    "date": "2026-11-05",
+    "category": "Information",
+    "title": "Versuche bei Militär und Palastdivision",
+    "excerpt": "Mich beim Militär und bei der Palastdivision ausprobieren – leider in beiden Bereichen ohne Erfolg.",
+    "topic": "Orientierung / Militär und Palastdivision",
+    "body": "In diesem Spielmonat habe ich, Supada Itami, mich beim Militär und bei der Palastdivision ausprobiert. Ich wollte herausfinden, ob ich in einem dieser Bereiche meinen Platz finden kann und wie ich mich innerhalb Konohas einbringen könnte.\n\nLeider blieben meine Versuche bei beiden Divisionen ohne Erfolg. Das war für mich enttäuschend, denn ich hatte gehofft, dort einen weiteren Schritt auf meinem Weg machen zu können. Trotzdem möchte ich diese Erfahrungen in meinem Berichtsheft festhalten, weil auch Rückschläge zu meiner Entwicklung gehören.\n\nFür mich steht fest, dass ich mich weiter umsehen und an meinen Fähigkeiten arbeiten möchte. Ich habe beim Militär und bei der Palastdivision bisher keinen Erfolg gehabt, gebe die Suche nach einer passenden Aufgabe aber nicht auf."
+  },
+  {
+    "id": 39,
+    "date": "2026-11-06",
+    "category": "Information",
+    "title": "Mich im Bereich Wissenschaft ausprobieren",
+    "excerpt": "Einen weiteren Bereich ausprobieren und nach einem Platz in der Wissenschaft suchen – leider ohne Erfolg.",
+    "topic": "Orientierung / Wissenschaft",
+    "body": "Nachdem meine Versuche beim Militär und bei der Palastdivision ohne Erfolg geblieben waren, habe ich mich in diesem Spielmonat im Bereich Wissenschaft ausprobiert. Ich wollte eine weitere Möglichkeit kennenlernen und herausfinden, ob dieser Weg zu mir passt.\n\nLeider hatte ich auch dort keinen Erfolg. Damit blieb mein Wunsch, in einer Division Fuß zu fassen, zunächst offen. Für mich war das ein weiterer Rückschlag, den ich ehrlich in meiner Chronik festhalten möchte.\n\nIch nehme daraus mit, meine Suche geduldig fortzusetzen und meine eigenen Interessen genauer einzuordnen. Auch wenn es in der Wissenschaft nicht geklappt hat, möchte ich offen für andere Aufgaben bleiben und mich weiterentwickeln."
+  },
+  {
+    "id": 40,
+    "date": "2026-11-07",
+    "category": "Information",
+    "title": "Auch in der Archäologie ohne Erfolg",
+    "excerpt": "Mich auch in der Archäologie ausprobieren und trotz der bisherigen Rückschläge weitersuchen.",
+    "topic": "Orientierung / Archäologie",
+    "body": "In diesem Spielmonat habe ich mich auch im Bereich Archäologie ausprobiert. Nach meinen bisherigen Versuchen wollte ich eine weitere Möglichkeit nutzen, um einen passenden Aufgabenbereich für mich zu finden.\n\nLeider blieb auch dieser Versuch ohne Erfolg. Damit hatte ich mich beim Militär, bei der Palastdivision, in der Wissenschaft und in der Archäologie ausprobiert, ohne dort den erhofften Erfolg zu haben. Diese Phase war für mich enttäuschend und gehört trotzdem zu meinem Weg als Shinobi.\n\nIch möchte mich von diesen Rückschlägen nicht entmutigen lassen. Mein Ziel bleibt, eine Aufgabe zu finden, in der ich mich sinnvoll einbringen kann. Bis dahin will ich an meinen Grundlagen festhalten, weitere Erfahrungen sammeln und meinen eigenen Weg weitergehen."
   }
 ];
