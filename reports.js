@@ -1,8 +1,8 @@
 'use strict';
 const serverTimeline = Object.freeze({
   "startDate": "2026-10-25",
-  "asOfDate": "2026-11-29",
-  "serverDaysAsOf": 36
+  "asOfDate": "2026-12-03",
+  "serverDaysAsOf": 40
 });
 const reports = [
   {
@@ -355,5 +355,59 @@ const reports = [
     "excerpt": "Mich auch in der Archäologie ausprobieren und trotz der bisherigen Rückschläge weitersuchen.",
     "topic": "Orientierung / Archäologie",
     "body": "In diesem Spielmonat habe ich mich auch im Bereich Archäologie ausprobiert. Nach meinen bisherigen Versuchen wollte ich eine weitere Möglichkeit nutzen, um einen passenden Aufgabenbereich für mich zu finden.\n\nLeider blieb auch dieser Versuch ohne Erfolg. Damit hatte ich mich beim Militär, bei der Palastdivision, in der Wissenschaft und in der Archäologie ausprobiert, ohne dort den erhofften Erfolg zu haben. Diese Phase war für mich enttäuschend und gehört trotzdem zu meinem Weg als Shinobi.\n\nIch möchte mich von diesen Rückschlägen nicht entmutigen lassen. Mein Ziel bleibt, eine Aufgabe zu finden, in der ich mich sinnvoll einbringen kann. Bis dahin will ich an meinen Grundlagen festhalten, weitere Erfahrungen sammeln und meinen eigenen Weg weitergehen."
+  },
+  {
+    "id": 41,
+    "date": "2026-11-28",
+    "category": "Information",
+    "title": "Geleitschutz unter Hogikis Leitung nachbetrachten",
+    "excerpt": "Auf die Begleitung der Diplomatenteams und des Hokage zurückblicken und die Zusammenarbeit mit Hogiki einordnen.",
+    "topic": "Rückblick / Geleitschutz und Teamarbeit",
+    "body": "Heute blicke ich auf die Geleitschutzmission vom 27.11.2026 zurück. Wir haben die Diplomatenteams und den Hokage begleitet und beschützt. Mein Bruder Hogiki war dabei der Teamleiter. Diesen Einsatz möchte ich auch mit etwas Abstand in meinem Berichtsheft betrachten.\n\nFür mich bleibt besonders die Zusammenarbeit unter seiner Leitung in Erinnerung. Als Teil eines Teams muss ich die gemeinsame Aufgabe im Blick behalten und mich auf Absprachen verlassen können. Dass Hogiki mein Bruder ist, macht den Eintrag persönlich; im Einsatz zählt für mich zugleich die Verantwortung, die wir miteinander tragen.\n\nAus diesem Rückblick nehme ich mir vor, weiterhin aufmerksam zuzuhören und meine Rolle bei Schutzaufgaben zuverlässig auszufüllen. Ich möchte die Erfahrungen aus dem Geleitschutz nutzen, um meine Zusammenarbeit mit anderen bewusster zu gestalten."
+  },
+  {
+    "id": 42,
+    "date": "2026-11-29",
+    "category": "Information",
+    "title": "Futton – die Stärke des Nebels",
+    "excerpt": "Mein neues Kekkei Genkai Futton in meiner Chronik festhalten und meinen weiteren Weg einordnen.",
+    "topic": "Kekkei Genkai / Futton",
+    "body": "In diesem Eintrag halte ich eine neue Entwicklung fest: Mein neues Kekkei Genkai ist Futton – die Stärke des Nebels. Es gehört nun zu meinem Weg als Supada Itami und hat auch in meinem Steckbrief seinen Platz.\n\nFür mich ist dieser neue Abschnitt ein Anlass, meine Fähigkeiten mit Geduld und Verantwortungsbewusstsein zu betrachten. Ich möchte mir Zeit nehmen, mein Futton besser kennenzulernen und meine eigenen Grenzen aufmerksam wahrzunehmen. Dabei bleiben Konzentration und ein bewusster Umgang mit meinem Chakra wichtige Grundlagen.\n\nMein Ziel ist es, mich Schritt für Schritt weiterzuentwickeln. Ich möchte meine künftigen Erfahrungen ehrlich festhalten und neue Möglichkeiten mit der Disziplin verbinden, an der ich bereits gearbeitet habe. Futton ist ein neues Kapitel in meiner Chronik; meinen Weg gehe ich weiterhin mit meinen eigenen Entscheidungen."
+  },
+  {
+    "id": 43,
+    "date": "2026-11-30",
+    "category": "Information",
+    "title": "Was für mich im Schutzdienst zählt",
+    "excerpt": "Die bisherigen Erfahrungen mit Schutzaufgaben und dem Kampftest zusammenführen.",
+    "topic": "Personenschutz / Verantwortung und Verlässlichkeit",
+    "body": "Zum Monatsende ordne ich meine bisherigen Erfahrungen im Personenschutz. Die Schutzmission für die Diplomatenführung, der mit meinem Bruder Hogiki bestandene Kampftest und der spätere Geleitschutz für die Diplomatenteams und den Hokage bilden dafür wichtige Bezugspunkte.\n\nBeim Blick auf diese Aufgaben wird mir deutlich, worauf ich meinen Schwerpunkt legen möchte: auf Verlässlichkeit, verständliche Absprachen und Aufmerksamkeit für die gemeinsame Verantwortung. Ich möchte nicht nur meine eigenen Fähigkeiten betrachten, sondern auch erkennen, welchen Beitrag ich im Zusammenspiel mit den anderen leisten kann.\n\nFür kommende Schutzaufgaben nehme ich mir vor, Fragen rechtzeitig anzusprechen und mich auf klare Absprachen zu konzentrieren. Die bisherigen Erfahrungen geben mir Orientierung. Gleichzeitig möchte ich offen dafür bleiben, von anderen zu lernen und meine eigene Herangehensweise zu überprüfen."
+  },
+  {
+    "id": 44,
+    "date": "2026-12-01",
+    "category": "Information",
+    "title": "Verantwortung im Team bewusst angehen",
+    "excerpt": "Über Zusammenarbeit, Führung und den eigenen Umgang mit Verantwortung nachdenken.",
+    "topic": "Zusammenarbeit / Verantwortung im Team",
+    "body": "Mit dem Beginn des neuen Monats halte ich fest, wie ich mit Verantwortung innerhalb eines Teams umgehen möchte. Meine bisherigen Einsätze haben mir Anlass gegeben, über die Verbindung zwischen klaren Anweisungen, gegenseitigem Vertrauen und eigenständigem Mitdenken nachzudenken.\n\nFür mich bedeutet Verantwortung, die gemeinsame Aufgabe verständlich zu machen und gleichzeitig auf die Menschen im Team zu achten. Ich möchte Rückmeldungen ernst nehmen und bei Unklarheiten nachfragen. Auch wenn eine Situation angespannt ist, soll meine eigene Haltung ruhig und nachvollziehbar bleiben.\n\nDiese Gedanken nehme ich für meine nächsten Aufgaben mit. Ich möchte mich darauf vorbereiten, bei Bedarf mehr Verantwortung zu tragen, ohne dabei den Blick für meine eigenen Lernfelder zu verlieren. Zuverlässigkeit zeigt sich für mich daran, wie ich mit anderen zusammenarbeite und zu meinen Aufgaben stehe."
+  },
+  {
+    "id": 45,
+    "date": "2026-12-02",
+    "category": "Mission",
+    "title": "Verwaltung der Schutzdivision übernehmen und ein Team führen",
+    "excerpt": "02.12.2026: Die Verwaltung der Schutzdivision übernehmen, die ersten Leute testen und bei der Jagd nach einer Verräterin das Team anführen.",
+    "topic": "Schutzdivision / Verwaltung, Tests und Teamführung",
+    "body": "Am 02.12.2026 habe ich, Supada Itami, die Verwaltung der Schutzdivision übernommen. Damit ist eine neue Aufgabe zu meinen bisherigen Tätigkeiten hinzugekommen. Diesen Schritt halte ich als wichtigen Abschnitt meines weiteren Weges fest.\n\nAußerdem habe ich die ersten Leute getestet. Für mich verbindet sich damit die Verantwortung, aufmerksam und gewissenhaft an solche Aufgaben heranzugehen. Ich möchte die Menschen, mit denen ich zusammenarbeite, ernst nehmen und meine eigene Rolle bewusst ausfüllen.\n\nAm selben Tag habe ich eine Verräterin gejagt und dabei das Team angeführt. Bei diesem Einsatz lag die Führung des Teams bei mir. Mir war wichtig, die gemeinsame Aufgabe im Blick zu behalten und mich auf die Abstimmung mit den anderen zu konzentrieren.\n\nDie Übernahme der Verwaltung, die ersten Tests und die Teamführung bei der Verfolgung machen diesen Tag zu einem besonderen Eintrag in meinem Berichtsheft. Ich nehme daraus die Aufgabe mit, meine Verantwortung sorgfältig zu tragen und sowohl bei organisatorischen Tätigkeiten als auch im Team weiter dazuzulernen."
+  },
+  {
+    "id": 46,
+    "date": "2026-12-03",
+    "category": "Information",
+    "title": "Auf den ersten Tag in der Verwaltung zurückblicken",
+    "excerpt": "Die neuen Aufgaben in der Schutzdivision und die Teamführung vom Vortag einordnen.",
+    "topic": "Schutzdivision / Rückblick und nächste Ziele",
+    "body": "Heute blicke ich auf den 02.12.2026 zurück. Ich habe die Verwaltung der Schutzdivision übernommen, die ersten Leute getestet und bei der Jagd nach einer Verräterin das Team angeführt. Diese unterschiedlichen Aufgaben möchte ich nun für meinen weiteren Weg einordnen.\n\nDie Verwaltung bringt für mich einen anderen Schwerpunkt mit sich als ein Einsatz. Ich möchte Abläufe verständlich halten, Absprachen ernst nehmen und meine Aufgaben verlässlich bearbeiten. Auch bei weiteren Tests ist es mein Ziel, aufmerksam vorzugehen und meine Verantwortung gegenüber den anderen bewusst wahrzunehmen.\n\nAus der Teamführung vom Vortag nehme ich den Anspruch mit, die gemeinsame Aufgabe klar im Blick zu behalten und offen für Rückmeldungen zu bleiben. Für die nächste Zeit möchte ich organisatorische Verantwortung und Zusammenarbeit miteinander verbinden. Mein Berichtsheft soll mir dabei helfen, Erfahrungen festzuhalten und meine nächsten Schritte mit Bedacht zu wählen."
   }
 ];

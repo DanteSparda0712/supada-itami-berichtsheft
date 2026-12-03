@@ -1,6 +1,6 @@
 # Supada Itami · Das Konoha-Buch
 
-Persönliche Naruto-Rollenspiel-Chronik mit 40 Berichten, gegliedert nach Spielmonaten. Statische Website auf GitHub Pages, ohne Build.
+Persönliche Naruto-Rollenspiel-Chronik mit 46 Berichten, gegliedert nach Spielmonaten. Statische Website auf GitHub Pages, ohne Build.
 
 ## Zeitrechnung
 
@@ -8,7 +8,7 @@ Persönliche Naruto-Rollenspiel-Chronik mit 40 Berichten, gegliedert nach Spielm
 
 Die ersten beiden früheren Datierungsvorschläge wurden auf den ersten Servertag gelegt. Die bisherigen 24 Berichtstexte, Titel und IDs bleiben erhalten. Mehrere Berichte vom selben realen Datum stehen zusammen in einem Spielmonat. Monate ohne Bericht werden als solche angezeigt; es werden keine Tätigkeiten ergänzt. Die Spielzeit ist die seit dem Beitritt vergangene Zeit, keine Angabe zum Alter des Charakters.
 
-Die Monatszählung wächst beim Laden mit dem realen Datum in Europe/Berlin weiter. Der aktuelle Dokumentationsstand am 29.11.2026 entspricht Servertag 36 und Spielmonat 36. Ein früher eingestelltes Geräte-Datum lässt den belegten Stand nicht zurückfallen.
+Die Monatszählung wächst beim Laden mit dem realen Datum in Europe/Berlin weiter. Der aktuelle Dokumentationsstand am 03.12.2026 entspricht Servertag 40 und Spielmonat 40. Ein früher eingestelltes Geräte-Datum lässt den belegten Stand nicht zurückfallen.
 
 | Rangaufstieg | Reales Datum | Spielmonat |
 | --- | --- | --- |
@@ -26,11 +26,15 @@ Bericht 32 dokumentiert den Schutz von Konohas Mauern am **22.11.2026**, dem vom
 
 ## Berichte vom 24. bis 27.11.2026
 
-Die Berichte 34 bis 36 sind allgemeine, bearbeitbare Rückblicke zu den bereits bekannten Einsätzen an Konohas Mauern und im Reisdorf sowie zu den bisherigen Erfahrungen im Personenschutz. Für diese Tage wurden keine zusätzlichen Missionen oder Prüfergebnisse erfunden. Bericht 37 beruht auf der Angabe des Nutzers: Am **27.11.2026** nahm Supada Itami am Geleitschutz für die **Diplomatenteams und den Hokage** teil. Sein Bruder **Hogiki war der Teamleiter**. Die vier Berichte gehören zu den Spielmonaten 31 bis 34. Die bisherigen 33 Berichte bleiben unverändert; die Spielmonate 35 und 36 enthalten keine neuen Tätigkeiten.
+Die Berichte 34 bis 36 sind allgemeine, bearbeitbare Rückblicke zu den bereits bekannten Einsätzen an Konohas Mauern und im Reisdorf sowie zu den bisherigen Erfahrungen im Personenschutz. Für diese Tage wurden keine zusätzlichen Missionen oder Prüfergebnisse erfunden. Bericht 37 beruht auf der Angabe des Nutzers: Am **27.11.2026** nahm Supada Itami am Geleitschutz für die **Diplomatenteams und den Hokage** teil. Sein Bruder **Hogiki war der Teamleiter**. Die vier Berichte gehören zu den Spielmonaten 31 bis 34. Die bisherigen 33 Berichte bleiben unverändert..
 
 ## Ergänzte Spielmonate 12 bis 14
 
 Die Berichte 38 bis 40 füllen die zuvor leeren Spielmonate **12 bis 14** (05.–07.11.2026). Sie beschreiben die vom Nutzer genannten erfolglosen Versuche beim Militär, bei der Palastdivision, in der Wissenschaft und in der Archäologie. Die Aufteilung auf die drei Spielmonate ist eine redaktionelle Zuordnung; konkrete Prüfungen, Ablehnungsgründe oder spätere Aufnahmen werden nicht ergänzt. Die bisherigen 37 Berichte sowie alle Rangaufstiege bleiben unverändert. Berichts-IDs bleiben stabil; die Monatsansicht ordnet die neuen Einträge nach ihrem Datum ein.
+
+## Berichte vom 28.11. bis 03.12.2026
+
+Die Berichte 41 bis 46 ergänzen die Spielmonate **35 bis 40**. Die allgemeinen Rückblicke für den 28.11., 30.11., 01.12. und 03.12. beziehen sich auf bereits bekannte Aufgaben; für den 29.11. wird das vom Nutzer genannte neue Kekkei Genkai **Futton – die Stärke des Nebels** festgehalten. Der Bericht vom **02.12.2026** beruht auf den neuen Angaben: Supada Itami hat die **Verwaltung der Schutzdivision übernommen**, die **ersten Leute getestet** und bei der **Jagd nach einer Verräterin das Team angeführt**. Eine Gefangennahme, Testergebnisse, Namen von Beteiligten oder eine Beförderung werden nicht ergänzt. Die bisherigen 40 Berichte bleiben unverändert.
 
 ## Bedienung
 
@@ -40,7 +44,7 @@ Die Berichte 38 bis 40 füllen die zuvor leeren Spielmonate **12 bis 14** (05.�
 - Auf dem Handy zwischen „Monate“ und „Lesen“ wechseln.
 - „Bearbeiten“ ändert einzelne Berichte. Das reale Datum bestimmt ihren Spielmonat. Rangtitel und Rangdaten bleiben fest.
 - Vorhandene Änderungen bleiben unter `supada-itami-reports-v1` erhalten. Frühere Datierungsvorschläge außerhalb der Serverzeit werden für die Zuordnung auf deren Grenzen begrenzt; gespeicherte Texte werden nicht überschrieben.
-- „Text“ und „Drucken / PDF“ exportieren alle Spielmonate und alle 40 Berichte mit der Zeitregel und den realen Daten.
+- „Text“ und „Drucken / PDF“ exportieren alle Spielmonate und alle 46 Berichte mit der Zeitregel und den realen Daten.
 
 Berichte sind fiktive, bearbeitbare Textvorschläge für das Rollenspiel. Das aktuelle Kekkei Genkai ist **Futton – die Stärke des Nebels**. Charakterbild, Konin-Rang und Nindō „Der Tod ist keine Schande.“ bleiben erhalten. Frühere Berichte über Daiton bleiben als historische Einträge bestehen.
 
