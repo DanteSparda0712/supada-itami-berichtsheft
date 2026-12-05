@@ -1,6 +1,6 @@
 # Supada Itami · Das Konoha-Buch
 
-Persönliche Naruto-Rollenspiel-Chronik mit 46 Berichten, gegliedert nach Spielmonaten. Statische Website auf GitHub Pages, ohne Build.
+Persönliche Naruto-Rollenspiel-Chronik mit 50 Berichten, gegliedert nach Spielmonaten. Statische Website auf GitHub Pages, ohne Build.
 
 ## Zeitrechnung
 
@@ -8,13 +8,15 @@ Persönliche Naruto-Rollenspiel-Chronik mit 46 Berichten, gegliedert nach Spielm
 
 Die ersten beiden früheren Datierungsvorschläge wurden auf den ersten Servertag gelegt. Die bisherigen 24 Berichtstexte, Titel und IDs bleiben erhalten. Mehrere Berichte vom selben realen Datum stehen zusammen in einem Spielmonat. Monate ohne Bericht werden als solche angezeigt; es werden keine Tätigkeiten ergänzt. Die Spielzeit ist die seit dem Beitritt vergangene Zeit, keine Angabe zum Alter des Charakters.
 
-Die Monatszählung wächst beim Laden mit dem realen Datum in Europe/Berlin weiter. Der aktuelle Dokumentationsstand am 03.12.2026 entspricht Servertag 40 und Spielmonat 40. Ein früher eingestelltes Geräte-Datum lässt den belegten Stand nicht zurückfallen.
+Die Monatszählung wächst beim Laden mit dem realen Datum in Europe/Berlin weiter. Der aktuelle Dokumentationsstand am 05.12.2026 entspricht Servertag 42 und Spielmonat 42. Ein früher eingestelltes Geräte-Datum lässt den belegten Stand nicht zurückfallen.
 
 | Rangaufstieg | Reales Datum | Spielmonat |
 | --- | --- | --- |
 | Bestätigter Genin | 28.10.2026 | 4 |
 | Chunin | 04.11.2026 | 11 |
 | Konin | 14.11.2026 | 21 |
+| Leutnant der Schutzdivision (Dienstgrad) | 02.12.2026 | 39 |
+| Tokubetsu Jonin | 03.12.2026 | 40 |
 
 ## Berichte vom 15. bis 21.11.2026
 
@@ -34,7 +36,11 @@ Die Berichte 38 bis 40 füllen die zuvor leeren Spielmonate **12 bis 14** (05.�
 
 ## Berichte vom 28.11. bis 03.12.2026
 
-Die Berichte 41 bis 46 ergänzen die Spielmonate **35 bis 40**. Die allgemeinen Rückblicke für den 28.11., 30.11., 01.12. und 03.12. beziehen sich auf bereits bekannte Aufgaben; für den 29.11. wird das vom Nutzer genannte neue Kekkei Genkai **Futton – die Stärke des Nebels** festgehalten. Der Bericht vom **02.12.2026** beruht auf den neuen Angaben: Supada Itami hat die **Verwaltung der Schutzdivision übernommen**, die **ersten Leute getestet** und bei der **Jagd nach einer Verräterin das Team angeführt**. Eine Gefangennahme, Testergebnisse, Namen von Beteiligten oder eine Beförderung werden nicht ergänzt. Die bisherigen 40 Berichte bleiben unverändert.
+Die Berichte 41 bis 46 ergänzen die Spielmonate **35 bis 40**. Die allgemeinen Rückblicke für den 28.11., 30.11., 01.12. und 03.12. beziehen sich auf bereits bekannte Aufgaben; für den 29.11. wird das vom Nutzer genannte neue Kekkei Genkai **Futton – die Stärke des Nebels** festgehalten. Der Bericht vom **02.12.2026** beruht auf den neuen Angaben: Supada Itami hat die **Verwaltung der Schutzdivision übernommen**, die **ersten Leute getestet** und bei der **Jagd nach einer Verräterin das Team angeführt**. Eine Gefangennahme, Testergebnisse oder Namen von Beteiligten werden nicht ergänzt. Die bisherigen 40 Berichte bleiben unverändert.
+
+## Rangänderungen und Berichte bis 05.12.2026
+
+Die neuen Berichte 47 bis 50 ergänzen die zuletzt genannten Ereignisse. **02.12.2026:** Ernennung zum Leutnant der Schutzdivision (Spielmonat 39). **03.12.2026:** Beförderung zum Tokubetsu Jonin (Spielmonat 40). Diese beiden Berichte stehen zusätzlich zu den bisherigen Einträgen desselben Tages. **04.12.2026:** drei geleitete Trainings zu VIP-Schutz, Evakuierung und Informationsbeschaffung (Spielmonat 41). Der Eintrag für **05.12.2026** fasst die vom Nutzer genannte laufende Missionsführung und Verwaltung der Schutzdivision zusammen (Spielmonat 42); konkrete Missionsziele oder Ergebnisse werden nicht ergänzt. Die bisherigen 46 Berichte bleiben unverändert. Cover, Steckbrief und Rangübersicht zeigen den aktuellen Rang und Dienstgrad; frühere Rangaufstiege bleiben erhalten.
 
 ## Bedienung
 
@@ -44,9 +50,9 @@ Die Berichte 41 bis 46 ergänzen die Spielmonate **35 bis 40**. Die allgemeinen 
 - Auf dem Handy zwischen „Monate“ und „Lesen“ wechseln.
 - „Bearbeiten“ ändert einzelne Berichte. Das reale Datum bestimmt ihren Spielmonat. Rangtitel und Rangdaten bleiben fest.
 - Vorhandene Änderungen bleiben unter `supada-itami-reports-v1` erhalten. Frühere Datierungsvorschläge außerhalb der Serverzeit werden für die Zuordnung auf deren Grenzen begrenzt; gespeicherte Texte werden nicht überschrieben.
-- „Text“ und „Drucken / PDF“ exportieren alle Spielmonate und alle 46 Berichte mit der Zeitregel und den realen Daten.
+- „Text“ und „Drucken / PDF“ exportieren alle Spielmonate und alle 50 Berichte mit der Zeitregel und den realen Daten.
 
-Berichte sind fiktive, bearbeitbare Textvorschläge für das Rollenspiel. Das aktuelle Kekkei Genkai ist **Futton – die Stärke des Nebels**. Charakterbild, Konin-Rang und Nindō „Der Tod ist keine Schande.“ bleiben erhalten. Frühere Berichte über Daiton bleiben als historische Einträge bestehen.
+Berichte sind fiktive, bearbeitbare Textvorschläge für das Rollenspiel. Das aktuelle Kekkei Genkai ist **Futton – die Stärke des Nebels**. Aktueller Shinobi-Rang ist **Tokubetsu Jonin** seit dem 03.12.2026; seit dem 02.12.2026 ist Supada außerdem **Leutnant der Schutzdivision**. Charakterbild und Nindō „Der Tod ist keine Schande.“ bleiben erhalten. Frühere Berichte über Daiton bleiben als historische Einträge bestehen.
 
 ## Aufbau und Direktlinks
 

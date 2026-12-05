@@ -1,8 +1,8 @@
 'use strict';
 const serverTimeline = Object.freeze({
   "startDate": "2026-10-25",
-  "asOfDate": "2026-12-03",
-  "serverDaysAsOf": 40
+  "asOfDate": "2026-12-05",
+  "serverDaysAsOf": 42
 });
 const reports = [
   {
@@ -409,5 +409,41 @@ const reports = [
     "excerpt": "Die neuen Aufgaben in der Schutzdivision und die Teamführung vom Vortag einordnen.",
     "topic": "Schutzdivision / Rückblick und nächste Ziele",
     "body": "Heute blicke ich auf den 02.12.2026 zurück. Ich habe die Verwaltung der Schutzdivision übernommen, die ersten Leute getestet und bei der Jagd nach einer Verräterin das Team angeführt. Diese unterschiedlichen Aufgaben möchte ich nun für meinen weiteren Weg einordnen.\n\nDie Verwaltung bringt für mich einen anderen Schwerpunkt mit sich als ein Einsatz. Ich möchte Abläufe verständlich halten, Absprachen ernst nehmen und meine Aufgaben verlässlich bearbeiten. Auch bei weiteren Tests ist es mein Ziel, aufmerksam vorzugehen und meine Verantwortung gegenüber den anderen bewusst wahrzunehmen.\n\nAus der Teamführung vom Vortag nehme ich den Anspruch mit, die gemeinsame Aufgabe klar im Blick zu behalten und offen für Rückmeldungen zu bleiben. Für die nächste Zeit möchte ich organisatorische Verantwortung und Zusammenarbeit miteinander verbinden. Mein Berichtsheft soll mir dabei helfen, Erfahrungen festzuhalten und meine nächsten Schritte mit Bedacht zu wählen."
+  },
+  {
+    "id": 47,
+    "date": "2026-12-02",
+    "category": "Rangaufstieg",
+    "title": "Ernennung zum Leutnant der Schutzdivision",
+    "excerpt": "02.12.2026: Zum Leutnant der Schutzdivision ernannt und weitere Verantwortung übernommen.",
+    "topic": "Schutzdivision / Ernennung zum Leutnant",
+    "body": "Am 02.12.2026 wurde ich, Supada Itami, zum Leutnant der Schutzdivision ernannt. Diese Ernennung gehört zu dem Tag, an dem ich auch die Verwaltung der Division übernommen, die ersten Leute getestet und bei der Jagd nach einer Verräterin das Team angeführt habe.\n\nMit dem Dienstgrad Leutnant verbinde ich die Verantwortung, meine Aufgaben sorgfältig wahrzunehmen und für die Menschen in der Division verlässlich zu sein. Für mich gehören die organisatorische Arbeit und die Zusammenarbeit im Einsatz eng zusammen.\n\nIch möchte dieser Aufgabe mit Aufmerksamkeit und klaren Absprachen begegnen. Die Ernennung ist ein wichtiger Schritt auf meinem Weg innerhalb der Schutzdivision und hat deshalb einen eigenen Platz in meinem Berichtsheft."
+  },
+  {
+    "id": 48,
+    "date": "2026-12-03",
+    "category": "Rangaufstieg",
+    "title": "Neuer Rang: Tokubetsu Jonin",
+    "excerpt": "03.12.2026: Zum Tokubetsu Jonin aufgestiegen – ein neuer Meilenstein nach meinem Konin-Rang.",
+    "topic": "Rangaufstieg / Tokubetsu Jonin",
+    "body": "Am 03.12.2026 wurde ich, Supada Itami, zum Tokubetsu Jonin befördert. Nach meinem Konin-Rang vom 14.11.2026 ist dies der nächste festgehaltene Rangaufstieg auf meinem Shinobi-Weg. Am Vortag war ich bereits zum Leutnant der Schutzdivision ernannt worden.\n\nBeide Entwicklungen verbinden sich für mich mit meinen Aufgaben in der Schutzdivision. Ich führe die Division bei Missionen an und kümmere mich um ihre Verwaltung. Dabei möchte ich meine Verantwortung im Einsatz genauso gewissenhaft tragen wie bei den organisatorischen Aufgaben.\n\nDer neue Rang motiviert mich, meine Fähigkeiten weiterzuentwickeln und aufmerksam mit den anderen zusammenzuarbeiten. Seit dem 03.12.2026 trage ich den Rang Tokubetsu Jonin. Meine Aufgabe als Leutnant der Schutzdivision bleibt zugleich ein wichtiger Teil meines weiteren Weges."
+  },
+  {
+    "id": 49,
+    "date": "2026-12-04",
+    "category": "Training",
+    "title": "Drei Trainings für die Schutzdivision durchführen",
+    "excerpt": "04.12.2026: Ein VIP-Training, ein Evakuierungstraining und ein Training zur Informationsbeschaffung geleitet.",
+    "topic": "Schutzdivision / VIP-Schutz, Evakuierung und Informationsbeschaffung",
+    "body": "Am 04.12.2026 habe ich drei Trainings durchgeführt: ein VIP-Training, ein Evakuierungstraining und ein Training zur Informationsbeschaffung. Als Leutnant der Schutzdivision habe ich dabei die Verantwortung für die Anleitung übernommen.\n\nIm VIP-Training habe ich den Schutz einer anvertrauten Person aufgegriffen. Für mich standen Aufmerksamkeit, verlässliche Zusammenarbeit und die Konzentration auf den Schutzauftrag im Vordergrund. Mein Anspruch war, diese Verantwortung verständlich zu vermitteln.\n\nDas Evakuierungstraining widmete sich dem geordneten Handeln in einer angespannten Situation. Mir war wichtig, die Bedeutung klarer Absprachen, verständlicher Anweisungen und gegenseitiger Aufmerksamkeit hervorzuheben.\n\nIm dritten Training ging es um Informationsbeschaffung. Dabei beschäftigte ich mich mit der Bedeutung, Informationen aufmerksam aufzunehmen, nachvollziehbar einzuordnen und verständlich weiterzugeben. Für mich gehört dazu, bei Unklarheiten nachzufragen und Beobachtungen sorgfältig zu behandeln.\n\nMit den drei Trainings habe ich unterschiedliche Aufgabenbereiche der Schutzdivision aufgegriffen. Ich möchte diese Erfahrung nutzen, um meine Anleitung weiter zu verbessern und die gemeinsame Vorbereitung auf kommende Aufgaben bewusst zu gestalten."
+  },
+  {
+    "id": 50,
+    "date": "2026-12-05",
+    "category": "Information",
+    "title": "Die Schutzdivision auf Missionen führen und verwalten",
+    "excerpt": "Meine laufenden Aufgaben als Tokubetsu Jonin und Leutnant der Schutzdivision festhalten.",
+    "topic": "Schutzdivision / Missionsführung und Verwaltung",
+    "body": "In den Tagen nach meiner Ernennung zum Leutnant und meinem Aufstieg zum Tokubetsu Jonin habe ich die Schutzdivision bei Missionen angeführt und ihre Verwaltung weiter übernommen. Heute halte ich fest, wie diese Aufgaben meinen aktuellen Weg prägen.\n\nBei der Missionsführung steht für mich die gemeinsame Aufgabe im Mittelpunkt. Ich möchte verständlich kommunizieren, aufmerksam mit den anderen zusammenarbeiten und meine Verantwortung für die Abstimmung bewusst wahrnehmen. Die Verwaltung gehört für mich ebenso dazu: Absprachen und organisatorische Aufgaben sollen verlässlich bearbeitet werden.\n\nDie drei Trainings vom Vortag ergänzen diese Arbeit. Mit VIP-Schutz, Evakuierung und Informationsbeschaffung habe ich verschiedene Themen aufgegriffen, die für unsere gemeinsamen Aufgaben eine Rolle spielen. Dabei möchte ich selbst weiter lernen, wie ich Inhalte klarer vermitteln und andere bei ihrer Vorbereitung unterstützen kann.\n\nFür die nächste Zeit nehme ich mir vor, Missionsführung, Verwaltung und Training sorgfältig miteinander zu verbinden. Mein Berichtsheft hilft mir dabei, diese Erfahrungen festzuhalten und meine Verantwortung als Leutnant der Schutzdivision bewusst weiterzutragen."
   }
 ];
